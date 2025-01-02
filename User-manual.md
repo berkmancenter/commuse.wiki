@@ -150,3 +150,50 @@ To manage users, navigate to the "Users" section under the "Admin" category in t
 
 * Reintake Status: Set or update reintake statuses to track user engagement and compliance with community requirements.
 * Affiliation Settings: Adjust users' active affiliations, reflecting any changes in their professional relationships within the community.
+
+## Custom Fields
+
+**Accessing Custom Fields**
+
+Navigate to the "Custom Fields" section under the "Admin" category in the left sidebar. This section allows administrators to manage additional data fields tailored to the community’s specific needs.
+
+**Field Management**
+
+* Edit Existing Fields: Modify existing fields to update titles, types, or settings, ensuring the data remains relevant and useful.
+
+## Data Editor
+
+**Accessing Data Editor**
+
+Navigate to the "Data Editor" section via the "Admin" category in the left sidebar. This tool allows administrators to manage and modify existing data entries across user profiles or other data areas.
+
+**Data Management**
+
+* Search Functionality: Use the search bar to locate specific data entries quickly. This is essential for efficiently handling large datasets.
+* Edit Data: Click on a field’s "Edit" option to modify its content.
+
+## Profile Data Audit
+
+**Accessing Profile Data Audit**
+
+Navigate to the "Profile Data Audit" under the "Admin" category in the left sidebar. This section is designed to track and review changes made to user profiles, ensuring data integrity and transparency.
+
+**Audit Overview**
+
+* Change Logs: View comprehensive logs detailing every change to user profiles, including what was modified, by whom, and when. This ensures accountability and allows for easy tracking of data alterations.
+* Search and Filter: Use search functionality to find specific changes or filter by user, date, or field type to streamline the review process.
+
+**Change Details**
+
+* New vs. Old Values: Clearly see what data has been added, modified, or removed by comparing new and old values. This helps in understanding the nature and impact of changes.
+* User Involvement: Identify who made specific changes, aiding in accountability and auditing responsibilities within the administration.
+
+**Actions and Controls**
+
+* Reintake Changes: Review changes pending reintake approval to ensure compliance with community standards before they reflect in active profiles.
+* Field-Specific Filters: Filter audits by specific fields to focus on particular types of data changes, enhancing targeted review capabilities.
+
+**Administrative Benefits**
+
+* Maintain Data Accuracy: Regular audits help maintain the accuracy and reliability of the community’s data, preventing errors or unauthorized changes.
+* Security and Compliance: Ensure that all data modifications adhere to organizational policies and legal regulations, safeguarding user information.
