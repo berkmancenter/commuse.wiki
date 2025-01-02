@@ -10,8 +10,6 @@ Navigation: Click on the "News & Events" section from the main menu on the left 
 
 Navigation: Select "People" from the left sidebar menu. This will bring you to a comprehensive view of community member profiles.
 
-### Main Features
-
 **Search Functionality**
 
 Search Bar: Located at the top of the "People" page, the search bar allows you to quickly locate specific users. Enter a name or relevant keywords to filter through profiles.
@@ -34,7 +32,7 @@ Export Data: The "Export" button allows you to download the current list of prof
 * CSV (Full Data Set): Export a complete dataset for each profile, ideal for more comprehensive data analysis.
 * Plain Text List of Emails: Quickly extract a list of emails for communication or record-keeping purposes.
 
-### Tips for Effective Use
+**Tips for Effective Use**
 
 * Refine Searches: Use the search bar in combination with filters to efficiently navigate through large numbers of profiles. This helps in pinpointing individuals or groups who match specific criteria.
 * Explore Profiles Thoroughly: Clicking into individual profiles not only provides more details but may also offer links to contact information, social media, and personal or professional websites, which can be valuable for networking.
@@ -48,13 +46,27 @@ Export Data: The "Export" button allows you to download the current list of prof
 
 Navigation: Select "People Map" from the left sidebar menu to view the geographical distribution of community members.
 
-### Main Features
+**Geographical Visualization**
 
-Geographical Visualization: The map displays pins or markers representing the locations of community members around the world. This visualization helps to understand where members are geographically based and can facilitate regional networking or meetups.
+The map displays pins or markers representing the locations of community members around the world. This visualization helps to understand where members are geographically based and can facilitate regional networking or meetups.
 
-### Use Cases
+**Use Cases**
 
 * Networking: Utilize the map to find nearby members for potential collaborations or establishing local community meetups.
 * Event Planning: Identify clusters of members in particular regions which could be potential locations for hosting events or gatherings.
 * Diversity Insights: Analyze geographical distribution to ensure diverse regional representation within projects or initiatives.
 
+## Edit Profile
+
+**Accessing Edit Profile**
+
+Navigation: Click on "Edit Profile" from the left sidebar menu to access your personal profile settings.
+
+**Profile Image**
+
+Upload New Image: Click "Upload new profile image" to select and upload a profile picture from your device.
+Remove Image: Use "Remove current image" to delete the existing profile picture.
+
+**Saving Changes**
+
+Save Button: After making any updates or changes, click the "Save" button at the top of the page to ensure all information is stored.
