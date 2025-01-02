@@ -86,3 +86,67 @@ Navigate to the "Account Settings" section through the left sidebar menu. This s
 
 * Changing Password: Regular password updates are crucial for maintaining account security. Enter a new password and confirm it to ensure consistency and prevent errors.
 * Security Recommendations: Choose a strong password with a combination of letters, numbers, and symbols to enhance protection against unauthorized access.
+
+# Admin
+
+## Settings
+
+**Accessing Admin Settings**
+
+To access the "Settings" in the admin section, navigate via the left sidebar under the "Admin" category. This area offers configuration controls to manage the overall functionality and preferences of the application effectively.
+
+**Saving Configuration**
+
+After making any changes, click "Save" to apply them.
+
+## Invitations
+
+**Accessing Invitations**
+
+To manage invitations, navigate to the "Invitations" section under the "Admin" category in the left sidebar. This section enables administrators to control and monitor the onboarding of new community members.
+
+**Creating Invitations**
+
+* New Invitations: Click "Create Invitation" to generate new invitation codes. Choose between single or multiple invitation types depending on your needs.
+* Expiration Date: Set expiration dates for invitation codes to ensure they are used within a specific timeframe, maintaining control over the joining process.
+
+**Managing Existing Invitations**
+
+* View Invitations: The section provides a list view of all current invitations, showing details such as code, validity, type, expiration date, and creation date.
+* Validity Status: Easily identify whether an invitation is valid or expired, helping to manage active or pending invitations efficiently.
+
+**Actions and Controls**
+
+* Copy Codes: Quickly copy invitation codes for distribution to potential new members.
+* Delete Invitations: Remove unwanted or expired invitations to keep the list organized and relevant.
+
+**Monitoring Usage**
+
+Administrators can track how and when invitations are used, allowing for insights into participation and interest levels in the community. This also helps in refining future recruitment strategies and managing community growth effectively. The Invitations section is essential for administratively controlling community access, facilitating structured growth, and ensuring that new member addition is aligned with community goals and policies.
+
+## Users
+
+**Accessing User Management**
+
+To manage users, navigate to the "Users" section under the "Admin" category in the left sidebar. This section allows administrators to oversee user profiles, roles, and statuses within the community.
+
+**User List Overview**
+
+* User Profiles: View a comprehensive list of all users, including their first and last names, email addresses, and status details such as role and activity.
+* Search and Filter: Use the search function to quickly find specific users. Filters can help refine the list based on criteria like status or role.
+
+**User Actions**
+
+* Create New User: Add individual users directly by entering their details, including name and email.
+* Import Users: Use the "Import from CSV" feature to bulk upload users, streamlining the onboarding process for larger groups.
+* Delete Users: Remove users as needed, ensuring the community list remains current and relevant.
+
+**Status Management**
+
+* Set Active/Inactive Status: Change user statuses to active or inactive based on participation levels or current standing with the community.
+* Role Assignment: Modify user roles to align with their responsibilities or contributions within the community.
+
+**Additional Features**
+
+* Reintake Status: Set or update reintake statuses to track user engagement and compliance with community requirements.
+* Affiliation Settings: Adjust users' active affiliations, reflecting any changes in their professional relationships within the community.
