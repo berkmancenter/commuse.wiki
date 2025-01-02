@@ -16,14 +16,14 @@ Search Bar: Located at the top of the "People" page, the search bar allows you t
 
 **Profile Cards**
 
-Overview: Each member's profile is displayed in a card format. These cards provide a snapshot of essential information.
-Detailed View: Click on a user's name or profile picture to view their detailed profile. Here you’ll find more information about their roles, affiliations, and additional contact details.
+* Overview: Each member's profile is displayed in a card format. These cards provide a snapshot of essential information.
+* Detailed View: Click on a user's name or profile picture to view their detailed profile. Here you’ll find more information about their roles, affiliations, and additional contact details.
 
 **Filters**
 
-Applying Filters: Click on "Filters" to reveal a sidebar of filtering options. Filters allow you to sort through profiles based on criteria such as areas of study, active affiliations, location, and other custom fields.
-Active Filters: Once applied, active filters will be displayed prominently, allowing you to see which filters are influencing the displayed results.
-Clearing Filters: Select "Clear all" to remove all active filters and reset the view to its default state.
+* Applying Filters: Click on "Filters" to reveal a sidebar of filtering options. Filters allow you to sort through profiles based on criteria such as areas of study, active affiliations, location, and other custom fields.
+* Active Filters: Once applied, active filters will be displayed prominently, allowing you to see which filters are influencing the displayed results.
+* Clearing Filters: Select "Clear all" to remove all active filters and reset the view to its default state.
 
 **Export Options**
 
@@ -64,9 +64,25 @@ Navigation: Click on "Edit Profile" from the left sidebar menu to access your pe
 
 **Profile Image**
 
-Upload New Image: Click "Upload new profile image" to select and upload a profile picture from your device.
-Remove Image: Use "Remove current image" to delete the existing profile picture.
+* Upload New Image: Click "Upload new profile image" to select and upload a profile picture from your device.**
+* Remove Image: Use "Remove current image" to delete the existing profile picture.**
 
 **Saving Changes**
 
 Save Button: After making any updates or changes, click the "Save" button at the top of the page to ensure all information is stored.
+
+## Account Settings
+
+**Accessing Account Settings**
+
+Navigate to the "Account Settings" section through the left sidebar menu. This section allows you to manage privacy settings and customize aspects of your account to ensure security and visibility align with your preferences.
+
+**Profile Visibility**
+
+* Visibility Options: Control who can see your profile by adjusting visibility settings. You can decide whether your profile is public to other community members or hidden.
+* Updating Visibility: Toggle your profile visibility settings to enable or disable access for others, and remember to save any changes you make to ensure they take effect immediately.
+
+**Password Management**
+
+* Changing Password: Regular password updates are crucial for maintaining account security. Enter a new password and confirm it to ensure consistency and prevent errors.
+* Security Recommendations: Choose a strong password with a combination of letters, numbers, and symbols to enhance protection against unauthorized access.
