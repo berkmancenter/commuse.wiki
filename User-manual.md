@@ -41,3 +41,20 @@ Export Data: The "Export" button allows you to download the current list of prof
 * Regular Updates: Encourage community members to keep their profiles updated to ensure accurate and useful information is available.
 * Engage the Community: Use the insights gathered from profiles to initiate contact with members who share common interests or might be collaborators for potential projects.
 * Utilize Exports: Regularly export data to maintain records, distribute community updates, and facilitate group communications. Ensure adherence to privacy policies when handling exported data.
+
+## People Map
+
+**Accessing the People Map**
+
+Navigation: Select "People Map" from the left sidebar menu to view the geographical distribution of community members.
+
+### Main Features
+
+Geographical Visualization: The map displays pins or markers representing the locations of community members around the world. This visualization helps to understand where members are geographically based and can facilitate regional networking or meetups.
+
+### Use Cases
+
+* Networking: Utilize the map to find nearby members for potential collaborations or establishing local community meetups.
+* Event Planning: Identify clusters of members in particular regions which could be potential locations for hosting events or gatherings.
+* Diversity Insights: Analyze geographical distribution to ensure diverse regional representation within projects or initiatives.
+
